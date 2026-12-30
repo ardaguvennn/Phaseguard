@@ -336,7 +336,7 @@ with tab3:
     presets = [
         ("Saf Parafin", 0.00),
         ("+%2 Grafen", 0.02),
-        ("+%5 Grafen (Optimum)", 0.05),
+        ("+%5 Grafen*", 0.05),
         ("+%10 Grafen", 0.10),
         ("+%15 Grafen", 0.15),
     ]
@@ -351,13 +351,14 @@ with tab3:
         max_temps.append(mt)
         table_rows.append({
             "Kompozit": label,
-            "Grafen (%)": f"%{g_ratio * 100:.0f}",
-            "Isıl İletkenlik (W/m·K)": f"{k_val:.2f}",
-            "Efektif Gizli Isı (kJ/kg)": f"{l_val:.1f}",
-            "Maks. Çekirdek Sıc. (°C)": f"{mt:.2f}",
+            "Grafen": f"%{g_ratio * 100:.0f}",
+            "k (W/m·K)": f"{k_val:.2f}",
+            "L_eff (kJ/kg)": f"{l_val:.1f}",
+            "Maks. T (°C)": f"{mt:.2f}",
         })
 
-    col_chart, col_tbl = st.columns([1.4, 1])
+    col_chart, col_tbl = st.columns([1.25, 1.15])
+
 
     with col_chart:
         fig3, ax3 = plt.subplots(figsize=(7.5, 4.6))
