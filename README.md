@@ -2,7 +2,7 @@
 
 **PhaseGuard**, elektrikli araçlar, İHA'lar ve enerji depolama sistemlerindeki lityum-iyon batarya paketlerinde **termal kaçak (thermal runaway)** riskini azaltmak ve **faz değiştiren malzeme (PCM) erime platosu kaynaklı sensör körlüğünü** aşmak için geliştirilmiş malzeme + yazılım hibrit termal yönetim ve erken uyarı platformudur.
 
-👉 **Canlı İnteraktif Web Demosu:** [PhaseGuard Dijital İkizini Dene](https://phaseguard.streamlit.app)
+👉 **İnteraktif Web Simülasyonu:** [PhaseGuard Dijital İkizini Dene](https://phaseguard.streamlit.app)
 
 ---
 
